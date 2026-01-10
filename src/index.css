@@ -11,3 +11,18 @@ html,body{
   background-color: black;
   color: whitesmoke;
 }
+::-webkit-scrollbar{
+  display: none;
+}
+.allProducts{
+  padding: 20px;
+}
+.product{
+  padding: 10px;
+}
+.btn{
+  padding: 10px;
+}
+.specificProduct{
+  padding: 20px;
+}

@@ -1,15 +1,15 @@
 import React from 'react'
-import Navbar from './components/Navbar'
-import Footer from './components/Footer'
-import Sections from './components/Sections'
-
+import { Route, Routes } from 'react-router-dom'
+import Home from './pages/Home'
+import ProductDetails from './pages/ProductDetails'
+import Products from './pages/Products'
 const App = () => {
   return (
-    <div>
-      <Navbar />
-      <Sections />
-      <Footer />
-    </div>
+    <Routes>
+      <Route path='/' element = {<Home/>}/>
+      <Route path='/products' element = {<Products/>}/>
+      <Route path='/products/:id' element = {<ProductDetails/>}/>
+    </Routes>
   )
 }
 
